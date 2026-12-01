@@ -4,7 +4,7 @@
 -- Running this file (re)creates the procedure; the workflow runs it with PROCEDURE dbo.initial_checks.
 
 
-CREATE OR REPLACE PROCEDURE dbo.initial_checks
+CREATE OR REPLACE PROCEDURE dwh.initial_checks
 BEGIN
 
 	-- Quantities and prices must be positive
