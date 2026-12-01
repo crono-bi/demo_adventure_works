@@ -2,7 +2,7 @@
 
 WORKFLOW 'load_datawarehouse' (
 	FILE '\jobs\import-all-parquets.job',
-	PROCEDURE dbo.initial_checks,
+	PROCEDURE dwh.initial_checks,
 	dwh.dim_dates,
 	dwh.dim_employees,
 	dwh.dim_products,
