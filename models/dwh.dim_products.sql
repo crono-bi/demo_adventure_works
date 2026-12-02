@@ -36,7 +36,7 @@ SELECT
 	products.reorder_level			reorder_level,
 	int(products.discontinued)		discontinued,
 	CASE
-		WHEN products.discontinued = 1 THEN 'Discontinued'
+		WHEN products.discontinued = YES THEN 'Discontinued'
 		WHEN products.units_in_stock = 0 THEN 'Out of stock'
 		WHEN products.units_in_stock + products.units_on_order <= products.reorder_level THEN 'Reorder'
 		ELSE 'OK'
